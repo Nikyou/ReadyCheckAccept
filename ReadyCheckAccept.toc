@@ -1,5 +1,5 @@
 ## Title: Ready Check Accept
-## Interface: 120100, 120105
+## Interface: 120100, 120105, 120107
 ## Version: @project-version@
 ## Author: Nikyou (Megabelly-Silvermoon EU)
 ## IconTexture: Interface\AddOns\ReadyCheckAccept\logo
